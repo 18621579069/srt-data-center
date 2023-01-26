@@ -1,0 +1,1 @@
+import"./user.vue_vue_type_script_setup_true_name_SysMenuIndex_lang.3bc30635.js";import{_ as i}from"./user.vue_vue_type_script_setup_true_name_SysMenuIndex_lang.3bc30635.js";import"./index.14bc3c0f.js";import"./role.6d837051.js";export{i as default};

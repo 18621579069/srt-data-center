@@ -1,0 +1,1 @@
+import"./access-task.vue_vue_type_script_setup_true_name_SrtTaskIndex_lang.86f77598.js";import{_ as i}from"./access-task.vue_vue_type_script_setup_true_name_SrtTaskIndex_lang.86f77598.js";import"./index.14bc3c0f.js";import"./access-task-detail.vue_vue_type_script_setup_true_name_SrtAccessTaskDetailIndex_lang.558f70fd.js";export{i as default};

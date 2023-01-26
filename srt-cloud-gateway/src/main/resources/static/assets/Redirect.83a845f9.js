@@ -1,0 +1,1 @@
+import{d as o,C as s,B as n,X as c}from"./index.14bc3c0f.js";const d=o({created(){const{params:e,query:r}=s(),{path:t}=e;n().replace({path:"/"+t,query:r}).catch(a=>{console.warn(a)})},render(){return c("div")}});export{d as default};

@@ -1,0 +1,30 @@
+package net.srt.quartz.enums;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+
+/**
+ * @ClassName JobGroupEnum
+ * @Author zrx
+ * @Date 2023/1/19 16:52
+ */
+@Getter
+@AllArgsConstructor
+public enum JobGroupEnum {
+
+	/**
+	 * 默认
+	 */
+	DEFAULT("default"),
+	/**
+	 * 数据接入
+	 */
+	DATA_ACCESS("data_access"),
+	/**
+	 * 数据生产
+	 */
+	DATA_PRODUCTION("data_production");
+
+
+	private final String value;
+}

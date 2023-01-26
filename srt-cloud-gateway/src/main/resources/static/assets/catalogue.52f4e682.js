@@ -1,0 +1,1 @@
+import{a6 as t}from"./index.14bc3c0f.js";const u=e=>t.get("/data-development/catalogue/"+e),o=e=>e.id?t.put("/data-development/catalogue",e):t.post("/data-development/catalogue",e),l=()=>t.get("/data-development/catalogue"),s=e=>t.delete("/data-development/catalogue/"+e);export{o as a,l as b,s as c,u};

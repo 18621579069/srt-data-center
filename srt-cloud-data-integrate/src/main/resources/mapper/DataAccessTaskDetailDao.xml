@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="net.srt.dao.DataAccessTaskDetailDao">
+
+    <resultMap type="net.srt.entity.DataAccessTaskDetailEntity" id="dataAccessTaskDetailMap">
+        <result property="id" column="id"/>
+        <result property="dataAccessId" column="data_access_id"/>
+        <result property="taskId" column="task_id"/>
+        <result property="sourceSchemaName" column="source_schema_name"/>
+        <result property="sourceTableName" column="source_table_name"/>
+        <result property="targetSchemaName" column="target_schema_name"/>
+        <result property="targetTableName" column="target_table_name"/>
+        <result property="syncCount" column="sync_count"/>
+        <result property="syncBytes" column="sync_bytes"/>
+        <result property="ifSuccess" column="if_success"/>
+        <result property="errorMsg" column="error_msg"/>
+        <result property="projectId" column="project_id"/>
+        <result property="createTime" column="create_time"/>
+    </resultMap>
+
+</mapper>

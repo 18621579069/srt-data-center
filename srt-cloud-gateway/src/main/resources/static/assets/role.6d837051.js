@@ -1,0 +1,1 @@
+import{a6 as e}from"./index.14bc3c0f.js";const o=()=>e.get("/sys/role/menu"),u=s=>e.get("/sys/role/"+s),i=()=>e.get("/sys/role/list"),l=s=>s.id?e.put("/sys/role",s):e.post("/sys/role",s),n=s=>e.put("/sys/role/data-scope",s),p=(s,t)=>e.post("/sys/role/user/"+s,t);export{u as a,l as b,n as c,p as d,i as e,o as u};

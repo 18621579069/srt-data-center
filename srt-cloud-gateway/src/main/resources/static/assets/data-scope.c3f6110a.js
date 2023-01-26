@@ -1,0 +1,1 @@
+import"./data-scope.vue_vue_type_script_setup_true_lang.2f484cd7.js";import{_ as f}from"./data-scope.vue_vue_type_script_setup_true_lang.2f484cd7.js";import"./index.14bc3c0f.js";import"./role.6d837051.js";import"./orgs.65685cb8.js";export{f as default};
