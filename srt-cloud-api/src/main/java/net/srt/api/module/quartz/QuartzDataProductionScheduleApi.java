@@ -11,7 +11,6 @@ import org.springframework.web.bind.annotation.PostMapping;
 /**
  * 数据集成-数据接入 定时api
  *
- * @author 阿沐 babamu@126.com
  *//*
 
 @FeignClient(name = ServerNames.QUARTZ_SERVER_NAME, contextId = "quartz-data-development-production-schedule")
