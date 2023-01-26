@@ -9,6 +9,7 @@ import lombok.SneakyThrows;
 import net.sf.jsqlparser.parser.CCJSqlParserUtil;
 import net.sf.jsqlparser.statement.Statement;
 import net.sf.jsqlparser.statement.select.Select;
+/*import net.srt.api.module.data.development.DataProductionTaskApi;*/
 import net.srt.api.module.data.development.DataProductionTaskApi;
 import net.srt.api.module.data.development.dto.DataProductionTaskDto;
 import net.srt.constants.DataHouseLayer;
@@ -64,7 +65,7 @@ public class DataDatabaseServiceImpl extends BaseServiceImpl<DataDatabaseDao, Da
 
 	private final DataAccessDao dataAccessDao;
 	private final DataAccessService dataAccessService;
-	private final DataProductionTaskApi productionTaskApi;
+	/*private final DataProductionTaskApi productionTaskApi;*/
 
 	@Override
 	public PageResult<DataDatabaseVO> page(DataDatabaseQuery query) {
@@ -133,12 +134,12 @@ public class DataDatabaseServiceImpl extends BaseServiceImpl<DataDatabaseDao, Da
 		if (dataAccessDao.selectOne(dataAccessEntityWrapper) != null) {
 			throw new ServerException("要删除的数据库中有数据接入任务与之关联，不允许删除！");
 		}
-		for (Long id : idList) {
+		/*for (Long id : idList) {
 			DataProductionTaskDto task = productionTaskApi.getByDbId(id).getData();
 			if (task != null) {
 				throw new ServerException(String.format("删除的数据中有数据生产任务【%s】与之关联，不允许删除！", task.getName()));
 			}
-		}
+		}*/
 		removeByIds(idList);
 	}
 

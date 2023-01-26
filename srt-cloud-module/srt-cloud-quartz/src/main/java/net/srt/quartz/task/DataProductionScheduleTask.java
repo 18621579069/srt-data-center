@@ -1,3 +1,4 @@
+/*
 package net.srt.quartz.task;
 
 import cn.hutool.core.thread.ThreadUtil;
@@ -6,11 +7,13 @@ import lombok.extern.slf4j.Slf4j;
 import net.srt.api.module.data.development.DataProductionScheduleApi;
 import org.springframework.stereotype.Component;
 
+*/
 /**
  * @ClassName DataProductionScheduleTask
  * @Author zrx
  * @Date 2023/1/19 14:39
- */
+ *//*
+
 @Slf4j
 @Component
 @RequiredArgsConstructor
@@ -28,3 +31,4 @@ public class DataProductionScheduleTask {
 	}
 
 }
+*/

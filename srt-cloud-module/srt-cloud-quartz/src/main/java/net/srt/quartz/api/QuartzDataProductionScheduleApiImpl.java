@@ -1,3 +1,4 @@
+/*
 package net.srt.quartz.api;
 
 import lombok.RequiredArgsConstructor;
@@ -15,11 +16,13 @@ import net.srt.quartz.utils.ScheduleUtils;
 import org.quartz.Scheduler;
 import org.springframework.web.bind.annotation.RestController;
 
+*/
 /**
  * 短信服务API
  *
  * @author 阿沐 babamu@126.com
- */
+ *//*
+
 @RestController
 @RequiredArgsConstructor
 public class QuartzDataProductionScheduleApiImpl implements QuartzDataProductionScheduleApi {
@@ -55,3 +58,4 @@ public class QuartzDataProductionScheduleApiImpl implements QuartzDataProduction
 				.params(String.valueOf(id)).once(scheduleDto.getIfCycle() == 0).build();
 	}
 }
+*/
