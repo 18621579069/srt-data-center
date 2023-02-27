@@ -3,40 +3,50 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
 
 ## 功能模块说明
 
-目前全局管理，应用管理，日志管理，系统管理，数据集成，数据开发几大模块已基本完毕。
+目前全局管理，应用管理，日志管理，系统管理，数据集成，数据开发，数据服务几大模块已基本完毕。
 
 - 数据集成
-
   - 数据库管理 — 管理用户添加的数据源，支持 MYSQL/ORACLE/SQLSERVER/POSTGRESQL/GREENPLUM/MARIADB/DB2/DM/OSCAR/KINGBASE8/OSCAR/GBASE8A/HIVE/SQLITE3/SYBASE，支持库表查询，测试连接等
   - 文件管理 — 管理用户上传的文件数据
   - 数据接入 — 接入外部数据源的数据到中台 **ODS** 层，也可自定义接入目的端数据源，支持一次性全量同步和周期性增量同步；可自定义表名，字段名的映射规则，支持正则表达式匹配；支持查看执行记录及详细执行结果，可查看同步的数据量，数据大小，成功表数量，失败表数量，成功信息，失败信息，也可查看具体每张表同步的数据量，数据大小，错误信息等，帮助用户全面掌握数据接入的执行情况
   - 贴源数据 — 查看接入到ods层的数据表和数据，可查看每张表的同步记录
-
 - 数据开发
   - 数据生产 — 对数据进行作业代码化编辑，自行 DDL 建模，运行，调试等
   - 调度中心
     - 调度管理 — 对生产作业进行流程编辑，可视化调度
     - 调度记录 — 查看调度结果，日志等
-
   - 运维中心 — 对作业执行运维管理
   - 资源中心
     - Flink 集群实例 — 管理 FLink 资源
     - Hadoop 集群配置 — 管理 Hadoop 资源
   - 配置中心 — 管理 FlinkSql 执行配置
-
+- 数据服务
+  - API 目录 — 用户自定义 API 目录，动态生成 API，对外提供服务
+  - API 权限 — 对私有 API 进行授权操作
+  - API 日志 — 查看 API 调用日志
+- 数据治理（待开发）
+  - 元数据
+    - 元模型 — 描述元数据的元数据，主要定义了元数据的属性，通常元模型都是系统内置的，如表元模型，字段元模型等
+    - 元数据采集 — 根据定义的元模型对元数据进行采集，通常是每一种元模型有自己内置的采集逻辑，可以设置采集周期等
+    - 元数据管理 — 对采集的元数据进行查看和管理
+  - 数据血缘 — 通过数据接入，数据生产流程之间的关系自动构建数据血缘关系图，追溯数据流向
+- 数据资产（待开发）
+  - 资源管理 — 自定义资源目录，在每个目录下自定义资源，挂在数据库，api等
+  - 资产总览 — 对中台资源做一个总的统计概览
+- 数据集市（待开发）
+  - 资源目录 — 中台资源目录以及目录下资源的查看，可对资源进行申请操作
+  - API 目录 — 中台 API 目录以及目录下 API 的查看，可对 API 进行申请
+  - 我的申请 — 可以查看自己的申请记录，审批结果
+  - 服务审批 — 管理员对其他角色的申请做出审批，若审批通过，申请人便可以收到审批通过的消息，使用自己申请的服务资源
 - 全局管理
   - 数据项目管理 — 中台项目的管理，每个项目下可以关联用户，用户只能查看自己关联的项目下的数据，所有的模块数据都会有所属项目
   - 数仓分层展示 — 对中台数仓的分成做展示说明
-  
 - 应用管理
   - 消息管理
     - 短信平台 — 集成短信平台，支持阿里，腾讯等常用的短信平台
     - 短信日志 — 调用短信所产生的日志
-  
 - 日志管理
-  
   - 登录日志 — 系统登录产生的日志
-  
 - 系统管理
   - 用户管理 — 对系统用户进行管理
   - 菜单管理 — 对系统菜单进行管理，用于实现动态菜单
@@ -159,27 +169,31 @@ sh startup.sh -m standalone
 
 #### 启动 srt-cloud-gateway
 
-运行 GatewayApplication.java（8082）
+运行 GatewayApplication.java
 
 #### 启动 srt-cloud-system
 
-运行 SystemApplication.java（8083）
+运行 SystemApplication.java
 
 #### 启动 srt-cloud-data-integrate
 
-运行 DataIntegrateApplication.java（8084）
+运行 DataIntegrateApplication.java
 
 #### 启动 srt-cloud-data-development
 
-运行 DataDevelopmentApplication.java（8085）
+运行 DataDevelopmentApplication.java
+
+#### 启动 srt-cloud-data-service
+
+运行 DataServiceApplication.java
 
 #### 启动 srt-cloud-quartz
 
-运行  QuartzApplication.java（8086）
+运行  QuartzApplication.java
 
 #### 启动 srt-cloud-message
 
-运行 MessageApplication.java（8087）
+运行 MessageApplication.java
 
 ### 启动前端
 
@@ -250,10 +264,24 @@ npm run build
 
 ![运维中心](images/运维中心.png)
 
+![API目录](images/api目录.png)
+
+![API目录](images/api修改.png)
+
+![API目录](images/api测试.png)
+
+![API目录](images/api权限.png)
+
+![API授权](images/api权限.png)
+
+![API授权](images/查看授权.png)
+
+![API授权](images/修改授权.png)
+
 ## 帮助支持
 
 源码只开源了数据集成部分，并且前端界面目前是打包后放在了 gateway 模块的 static 目录下，直接访问 localhost:8082 即可查看运行效果，其他暂时没有开源，毕竟开发起来并不容易，会收取点辛苦费用，希望大家可以理解。
 
-想要 **完整前后台源码** 的朋友请关注公众号 **螺旋编程极客** 发送 **数据中台咨询** 获取，同时提供 **程序部署指南，系统使用讲解录屏，源码讲解录屏** 等，平台在不断更新，不断完善之中，感谢您的支持与关注。
+想要 **完整前后台源码** 的朋友请关注公众号 **螺旋编程极客** 获取，同时提供 **程序部署指南，系统使用讲解录屏，源码讲解录屏** 等，平台在不断更新，不断完善之中，感谢您的支持与关注。
 
 ![公众号](images/公众号.jpg)
