@@ -295,6 +295,20 @@ npm run build
 
 ![元数据管理](images/元数据管理.png)
 
+## 鸣谢声明
+
+该项目使用借鉴了以下优秀项目的源码进行改造集成，特此鸣谢声明。
+
+**数据开发**
+
+[dinky](https://github.com/DataLinkDC/dinky)
+
+**数据集成**
+
+[dbswitch](https://gitee.com/inrgihc/dbswitch?_from=gitee_search)
+
+
+
 ## 帮助支持
 
 源码只开源了 **数据集成** 部分，并且前端界面目前是打包后放在了 gateway 模块的 static 目录下，直接访问 localhost:8082 即可查看运行效果，其他暂时没有开源，毕竟开发起来并不容易，会收取点辛苦费用，希望大家可以理解。
