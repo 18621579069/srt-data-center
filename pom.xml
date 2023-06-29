@@ -22,7 +22,7 @@
 		<module>srt-cloud-data-integrate</module>
 		<module>srt-cloud-system</module>
         <module>srt-cloud-gateway</module>
-        <!--完整源码请关注公众号 螺旋编程极客 发送 数据中台 获取-->
+        <!--完整源码请关注公众号 螺旋编程极客 加入知识星球 获取-->
         <!--<module>srt-cloud-data-development</module>
         <module>srt-cloud-data-service</module>-->
     </modules>
