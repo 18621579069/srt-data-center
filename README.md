@@ -32,10 +32,10 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
   - 数据血缘 — 通过数据接入，数据生产流程之间的关系自动构建数据血缘关系图，追溯数据流向（70%）
   - 数据标准
   - 数据质量
-- 数据资产（开发中）
+- 数据资产（70%）
   - 资源管理 — 自定义资源目录，在每个目录下自定义资源，挂在数据库，api等
   - 资产总览 — 对中台资源做一个总的统计概览
-- 数据集市（开发中）
+- 数据集市（50%）
   - 资源目录 — 中台资源目录以及目录下资源的查看，可对资源进行申请操作
   - API 目录 — 中台 API 目录以及目录下 API 的查看，可对 API 进行申请
   - 我的申请 — 可以查看自己的申请记录，审批结果
@@ -184,6 +184,10 @@ sh startup.sh -m standalone
 
 运行 DataGovernanceApplication.java
 
+#### 启动 srt-cloud-data-assets
+
+运行 DataAssetsApplication.java
+
 #### 启动 srt-cloud-quartz
 
 运行  QuartzApplication.java
@@ -299,9 +303,21 @@ npm run build
 
 ![](images/数仓切换.png)
 
+![资产目录](images/资产目录.png)
 
+![资产详情](images/资产详情.png)
 
+![开放范围](images/开放范围.png)
 
+![资源挂载](images/资源挂载.png)
+
+![挂载数据库表](images/挂载数据库表.png)
+
+![挂载API](images/挂载API.png)
+
+![数据库表](images/数据库表.png)
+
+![资源查阅](images/资源查阅.png)
 
 ## 鸣谢声明
 
