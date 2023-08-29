@@ -1,5 +1,5 @@
 ## 项目说明
-srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring Cloud Gateway、SpringBoot、Nacos、Redis、Mybatis-Plus，Tidb，Doris，Flink，Hadoop 等最新技术，开发的全新数睿通数据中台，包含数据集成（完成），数据开发（完成），数据治理，数据资产，数据服务，数据集市六大模块，解决数据孤岛问题，实现数据统一口径标准，自定义数据开发任务，帮助企业，政府等解决数据问题！
+srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring Cloud Gateway、SpringBoot、Nacos、Redis、Mybatis-Plus，Tidb，Doris，Flink，Hadoop 等最新技术，开发的全新数睿通数据中台，包含数据集成（完成），数据开发（完成），数据治理，数据资产，数据服务，数据集市六大模块，解决数据孤岛问题，实现数据统一口径标准，自定义数据开发任务，帮助企业，政府等解决数据问题！（源码只开源了 **数据集成** 部分，并且对数据库支持有限，完整源码获取方式拉到底见文末）
 
 ## 功能模块说明
 
@@ -29,15 +29,15 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
     - 元模型 — 描述元数据的元数据，主要定义了元数据的属性，通常元模型都是系统内置的，如表元模型，字段元模型等
     - 元数据采集 — 根据定义的元模型对元数据进行采集，通常是每一种元模型有自己内置的采集逻辑，可以设置采集周期等
     - 元数据管理 — 对采集的元数据进行查看和管理
-  - 数据血缘 — 通过数据接入，数据生产流程之间的关系自动构建数据血缘关系图，追溯数据流向（70%）
+  - 数据血缘 — 通过数据接入，数据生产流程之间的关系自动构建数据血缘关系图，追溯数据流向，目前通过neo4j查看血缘
   - 数据标准
   - 数据质量
-- 数据资产（70%）
+- 数据资产
   - 资源管理 — 自定义资源目录，在每个目录下自定义资源，挂在数据库，api等
-  - 资产总览 — 对中台资源做一个总的统计概览
-- 数据集市（50%）
+  - 资产总览 — 对中台资源做一个总的统计概览（开发中）
+- 数据集市
   - 资源目录 — 中台资源目录以及目录下资源的查看，可对资源进行申请操作
-  - API 目录 — 中台 API 目录以及目录下 API 的查看，可对 API 进行申请
+  - 我的应用 - 用于申请 API 时授权，调用 API 获取 token
   - 我的申请 — 可以查看自己的申请记录，审批结果
   - 服务审批 — 管理员对其他角色的申请做出审批，若审批通过，申请人便可以收到审批通过的消息，使用自己申请的服务资源
 - 全局管理
@@ -187,6 +187,10 @@ sh startup.sh -m standalone
 #### 启动 srt-cloud-data-assets
 
 运行 DataAssetsApplication.java
+
+#### 启动 srt-cloud-data-market
+
+运行 DataMarketApplication.java
 
 #### 启动 srt-cloud-quartz
 
