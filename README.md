@@ -195,10 +195,6 @@ sh startup.sh -m standalone
 
 运行 DataAssetsApplication.java
 
-#### 启动 srt-cloud-data-market（开源版本无）
-
-运行 DataMarketApplication.java
-
 #### 启动 srt-cloud-quartz
 
 运行  QuartzApplication.java
