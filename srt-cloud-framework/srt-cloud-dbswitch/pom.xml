@@ -85,10 +85,10 @@
             <artifactId>dm-jdbc</artifactId>
             <version>${dm-jdbc.version}</version>
         </dependency>
-        <!--mvn install:install-file -DgroupId=com.kingbase -DartifactId=kingbase-jdbc -Dversion=8.6.0 -Dpackaging=jar -Dfile=kingbase8-8.6.0.jar-->
+        <!--kingbase官方依赖-->
         <dependency>
-            <groupId>com.kingbase</groupId>
-            <artifactId>kingbase-jdbc</artifactId>
+            <groupId>cn.com.kingbase</groupId>
+            <artifactId>kingbase8</artifactId>
             <version>${kingbase-jdbc.version}</version>
         </dependency>
         <dependency>
