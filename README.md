@@ -1,5 +1,5 @@
 ## 项目说明
-srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring Cloud Gateway、SpringBoot、Nacos、Redis、Mybatis-Plus，Tidb，Doris，Flink，Hadoop 等最新技术，开发的全新数睿通数据中台，包含数据集成，数据开发，数据治理，数据资产，数据服务，数据集市六大模块，解决数据孤岛问题，实现数据统一口径标准，自定义数据开发任务，帮助企业，政府等解决数据问题！（源码只开源了 **数据集成** 部分，并且对数据库支持有限，完整源码获取方式拉到底见文末）
+srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring Cloud Gateway、SpringBoot、Nacos、Redis、Mybatis-Plus，Tidb，Doris，Flink，Hadoop 等最新技术，开发的数睿通2.0数据中台，包含数据集成，数据开发，数据治理，数据资产，数据服务，数据集市等模块，解决数据孤岛问题，实现数据统一口径标准，自定义数据开发任务，帮助企业，政府等解决数据问题！（源码只开源了 **数据集成** 部分，并且对数据库支持有限，完整源码获取方式拉到底见文末）
 
 
 ## 功能模块说明
@@ -15,6 +15,12 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
     - 填报表 — 自定义填报表单和字段
     - 录入查询 — 填报数据和查询
   - 贴源数据 — 查看接入到ods层的数据表和数据，可查看每张表的同步记录
+- 可视化 ETL
+  - 工具箱 — 查看常用的 ETL 工具箱组件
+  - 生产流程 — 以拖拉拽组件的方式构建流程，查看新增编辑 ETL 具体流程，流程具体运行尚需完善实现（50%）
+
+- 可视化 BI
+  - 大屏配置 — 查看大屏列表，支持可视化大屏编辑，克隆，复制链接等操作
 - 数据开发
 
   - 数据表 — 查看数仓分层数据，查看表信息，支持 sql 控制台
@@ -227,6 +233,10 @@ sh startup.sh -m standalone
 
 运行 MonitorAdminApplication.java
 
+#### 启动 srt-cloud-bi（开源版本无）
+
+运行 DataBiApplication.java
+
 ### 启动前端（开源版本无前端源码，已打包放入了 gateway 模块下的 static 目录下）
 
 安装版本号为`16.15.0`的`nodejs`，如果已经安装了，请先卸载，推荐使用 nvm 安装 node.js，方便切换不同版本
@@ -364,6 +374,14 @@ npm run build
 
 ![监控日志](images/监控日志.png)
 
+![ETL工具箱](images/ETL工具箱.png)
+
+![ETL流程](images/ETL流程.png)
+
+![BI大屏列表](images/BI大屏列表.png)
+
+![BI大屏设计器](images/BI大屏设计器.png)
+
 ## 鸣谢声明
 
 该项目使用借鉴了以下优秀开源项目的源码进行改造集成，特此鸣谢声明。
@@ -380,12 +398,18 @@ npm run build
 
 [dbswitch](https://gitee.com/inrgihc/dbswitch)
 
+**BI 可视化**
+
+[go-view](https://gitee.com/dromara/go-view)
+
+使用 go-view 需要注意保留大屏设计器的 logo 和 右上角声明，版权归 go-view 所有，如果想要修改 logo 和声明请联系 go-view 作者进行商用授权，特此声明。
+
 ## 帮助支持
 
-源码只开源了 **数据集成** 部分，并且对数据库支持有限，前端界面目前是打包后放在了 gateway 模块的 static 目录下，直接访问 localhost:8082 即可查看运行效果，其他部分没有开源，需要付费获取，毕竟开发起来并不容易，希望大家可以理解。
+源码只开源了 **数据集成** 部分，并且对数据库支持有限，前端界面目前是打包后放在了 gateway 模块的 static 目录下，直接访问 localhost:8082 即可查看运行效果，其他部分没有开源。
 
-系统已申请软著，著作权归作者所用，商用授权请关注公共号 **螺旋编程极客** 添加作者。
+系统已申请软著，著作权归作者所用，完整源码获取，商用授权请关注公众号 **螺旋编程极客** 添加作者。
 
-想要 **完整前后台源码** 的朋友请关注公众号 **螺旋编程极客** 获取，同时提供 **程序部署指南，系统使用讲解录屏，源码讲解录屏** 等，平台在不断更新，不断完善之中，感谢您的支持与关注。
+系统处于不断更新迭代之中，感谢您的支持与关注。
 
 ![公众号](images/公众号.jpg)
