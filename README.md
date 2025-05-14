@@ -8,9 +8,11 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
 
   - 数据库管理 — 管理用户添加的数据源，支持 MYSQL/ORACLE/SQLSERVER/POSTGRESQL/GREENPLUM/MARIADB/DB2/DM/OSCAR/KINGBASE8/OSCAR/GBASE8A/HIVE/SQLITE3/SYBASE/DORIS/MONGODB/HIVE/CLICKHOUSE ，支持库表查询，测试连接等
   - 文件管理 — 管理用户上传的文件数据
+  - api管理 — 管理api类型的数据源
   - 数据接入
     - dbswtich 接入— 底层使用 dbswtich 进行数据接入
     - seatunnel 接入 — 底层使用 seatunnel 进行数据接入
+  - api接入—接入api类型的数据源
   - 数据填报
     - 填报表 — 自定义填报表单和字段
     - 录入查询 — 填报数据和查询
@@ -385,6 +387,12 @@ npm run build
 ![etl运行](images/etl运行.jpg)
 
 ![资产总览](images/资产总览.jpg)
+
+![api管理1](images/api管理1.png)
+
+![api管理2](images/api管理2.png)
+
+![api接入](images/api接入.png)
 
 ## 鸣谢声明
 
