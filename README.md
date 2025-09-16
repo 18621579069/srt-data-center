@@ -336,8 +336,6 @@ npm run build
 
 ![元数据管理](images/元数据管理.png)
 
-![数据血缘](images/数据血缘.png)
-
 ![](images/数据标准.png)
 
 ![](images/规则配置.png)
@@ -405,6 +403,14 @@ npm run build
 ![权限配置](images/权限配置.png)
 
 ![权限信息](images/权限信息.png)
+
+![权限信息](images/血缘搜索.png)
+
+![权限信息](images/血缘图.png)
+
+![权限信息](images/关系详情.png)
+
+![权限信息](images/节点详情.png)
 
 ## 鸣谢声明
 
