@@ -7,20 +7,20 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
 - 数据集成
 
   - 数据库管理 — 管理用户添加的数据源，支持 MYSQL/ORACLE/SQLSERVER/POSTGRESQL/GREENPLUM/MARIADB/DB2/DM/OSCAR/KINGBASE8/OSCAR/GBASE8A/HIVE/SQLITE3/SYBASE/DORIS/MONGODB/HIVE/CLICKHOUSE ，支持库表查询，测试连接等
-  - 文件管理 — 管理用户上传的文件数据
   - api管理 — 管理api类型的数据源
+  - 文件管理 — 管理用户上传的文件数据
   - 数据接入
     - dbswtich 接入— 底层使用 dbswtich 进行数据接入
     - seatunnel 接入 — 底层使用 seatunnel 进行数据接入
-  - api接入—接入api类型的数据源
+  - api 接入 — 接入api类型的数据
   - 数据填报
     - 填报表 — 自定义填报表单和字段
     - 录入查询 — 填报数据和查询
   - 贴源数据 — 查看接入到ods层的数据表和数据，可查看每张表的同步记录
 - 可视化 ETL
   - 工具箱 — 查看常用的 ETL 工具箱组件
-  - 生产流程 — 以拖拉拽组件的方式构建流程，支持多种常用组件，可以进行数据抽取，过滤，清洗，加密，解密，脱敏等操作
-  - 流程日志—查看流程产生的日志，停止流程等
+  - 生产流程 — 以拖拉拽组件的方式构建流程，执行流程，支持多种常用组件，可以进行数据抽取，合并，清洗，过滤，加密，解密，脱敏等功能
+  - 流程日志—可以查看流程日志，停止运行中的流程
 - 可视化 BI
   - 大屏配置 — 查看大屏列表，支持可视化大屏编辑，克隆，复制链接等操作
 - 数据开发
@@ -66,6 +66,9 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
   - 数据推送
     - 推送配置 — 自定义数据推送配置，设置推送任务的 SDK 代码类路径
     - 推送任务 — 查看推送任务执行情况和日志
+  - 数据预警
+    - 预警指标 —新增预警指标，设置预警日志，监测脚本等
+    - 预警通知 — 查看预警通知，处理通知，查看实证数据等
 - 数据资产
   - 资源管理 — 自定义资源目录，在每个目录下自定义资源，挂在数据库，api等
   - 资产总览 — 对中台资源做一个总的统计概览
@@ -88,6 +91,7 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
 - 日志管理
 
   - 登录日志 — 系统登录产生的日志
+  - 审计日志 — 记录用户在平台产生的操作日志
 - 系统管理
   - 用户管理 — 对系统用户进行管理
   - 菜单管理 — 对系统菜单进行管理，用于实现动态菜单
@@ -97,6 +101,7 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
   - 岗位管理 — 岗位的管理
   - 角色管理 — 角色管理，可以为每个角色自定义菜单查看权限以及机构级的数据权限
   - 附件管理 — 系统附件管理，可以上传下载
+- AI 助手 — 本地部署的 AI 助手，可以与之交流对话，解决问题
 
 ## 系统数仓架构
 
@@ -411,6 +416,12 @@ npm run build
 ![权限信息](images/关系详情.png)
 
 ![权限信息](images/节点详情.png)
+
+![ai助手1](images/ai助手1.png)
+
+![ai助手2](images/ai助手2.png)
+
+![ai助手3](images/ai助手3.png)
 
 ## 鸣谢声明
 
