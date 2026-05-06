@@ -6,7 +6,7 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
 
 - 数据集成
 
-  - 数据库管理 — 管理用户添加的数据源，支持 MYSQL/ORACLE/SQLSERVER/POSTGRESQL/GREENPLUM/MARIADB/DB2/DM/OSCAR/KINGBASE8/OSCAR/GBASE8A/HIVE/SQLITE3/SYBASE/DORIS/MONGODB/HIVE/CLICKHOUSE/TDengine，支持库表查询，测试连接等
+  - 数据库管理 — 管理用户添加的数据源，支持 MYSQL/ORACLE/SQLSERVER/POSTGRESQL/GREENPLUM/MARIADB/DB2/DM/OSCAR/KINGBASE8/OSCAR/GBASE8A/HIVE/SQLITE3/SYBASE/DORIS/MONGODB/HIVE/CLICKHOUSE/TDengine ，支持库表查询，测试连接等
   - api管理 — 管理api类型的数据源
   - 文件管理 — 管理用户上传的文件数据
   - 数据接入
@@ -28,6 +28,9 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
   - 数据表 — 查看数仓分层数据，查看表信息，支持 sql 控制台
 
   - 数据生产 — 对数据进行作业代码化编辑，自行 DDL 建模，运行，调试等
+  - 数据指标
+    - 指标管理 — 以指标分类树组织指标资产，支持按指标编码、指标名称、指标类型、状态筛选查询；支持维护基础指标和复合指标，配置英文段名、数据类型、聚合类型、启用状态等信息；支持新增、编辑、删除、启停指标，并可通过 AI 创建生成指标草稿后人工确认保存。
+    - 指标模型 — 管理面向指标计算落地的模型配置，支持维护模型编码、模型名称、宽表名称、宽表表名、刷新类型、调度类型和状态；支持 AI 创建指标模型，启用后生成宽表并按模型配置产出数据，支持手动执行、周期调度、取消执行、禁用、查看模型和删除；支持查看模型执行记录、执行 SQL、执行日志、耗时、记录数和错误信息。
   - 调度中心
     - 调度管理 — 对生产作业进行流程编辑，可视化调度
     - 调度记录 — 查看调度结果，日志等
@@ -40,6 +43,7 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
 - 数据任务链
   - 任务链管理 — 提供任务链的查询与分页列表；支持新增/编辑/删除、发布/取消发布、手动执行；支持按步骤编排顺序执行（步骤可启停、排序、删除），步骤可串联数据集成-DBSwitch、数据集成-Seatunnel、数据集成-API、ETL、数据开发调度等任务；支持按任务类型分页查询并批量添加到步骤，自动去重并做必填与至少一个步骤校验。
   - 执行记录 —  提供任务链执行记录的查询与分页列表（支持按任务链名称、触发类型、运行状态、时间范围筛选）；支持批量删除记录、运行中停止；支持查看执行详情（总执行日志、各节点实际状态与节点日志），并支持刷新定位问题。
+
 - 数据服务
   - API 目录 — 用户自定义 API 目录，动态生成 API，对外提供服务
   - API 权限 — 对私有 API 进行授权操作
@@ -65,7 +69,7 @@ srt-cloud 是采用 Vue3，Ts，Spring Cloud Alibaba、SpringSecurity、Spring C
     - 标签类型 — 自定义标签类型
     - 标签实体 —自定义标签对象实体，标签的数据载体
     - 标签类目 — 管理标签类目，创建标签
-    - 即席查询 — 根据标签即席查询导出
+    - 即席查询 — 根据标签即席查询，导出
   - 数据推送
     - 推送配置 — 自定义数据推送配置，设置推送任务的 SDK 代码类路径
     - 推送任务 — 查看推送任务执行情况和日志
